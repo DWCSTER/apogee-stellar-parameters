@@ -1,6 +1,3 @@
-# apogee-stellar-parameters
-Cannon-style generative model inferring stellar parameters from 1,854 APOGEE spectra, with MCMC uncertainty quantification.
-
 # Inferring Stellar Parameters from APOGEE Spectra
 
 Astron 128 (Astronomy Data Science Laboratory), UC Berkeley, Fall 2024.
